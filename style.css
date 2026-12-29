@@ -21,3 +21,64 @@ h2{font-size:1.3rem;margin:1.8em 0 .4em}
 table{border-collapse:collapse;width:100%;font-size:.95rem}
 td,th{border-bottom:1px solid var(--line);padding:8px 6px;text-align:left;vertical-align:top}
 footer{padding-top:20px;padding-bottom:40px;color:var(--muted);font-size:.9rem;border-top:1px solid var(--line)}
+main ul{padding-left:20px}
+
+nav{display:flex;flex-wrap:wrap;gap:4px 18px}
+nav a{margin-left:0;white-space:nowrap}
+
+.card img{display:block;border-radius:12px;margin-bottom:8px}
+.cta{display:inline-block;background:var(--accent);color:#fff;text-decoration:none;font-weight:700;padding:12px 22px;border-radius:12px}
+
+#demo{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px;margin:24px 0;text-align:center;scroll-margin-top:12px}
+#demo h2{margin:0 0 6px}
+#demo button{font:inherit;color:var(--fg);background:var(--bg);border:1px solid var(--line);border-radius:10px;cursor:pointer;touch-action:manipulation}
+#demo .pick,#demo .row{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:12px 0}
+#demo .pick button,#demo .opt{padding:10px 16px;font-weight:600}
+.task{font-weight:700}
+.dots{display:grid;grid-template-columns:repeat(4,56px);gap:8px;justify-content:center}
+.dots span,#demo .dots button{width:56px;height:56px;border-radius:10px;background:var(--bg);border:1px solid var(--line)}
+.dots span.on,#demo .dots button.hit{background:var(--accent)}
+.fig{display:grid;grid-template-columns:repeat(6,30px);justify-content:center;gap:2px}
+.fig span{width:30px;height:30px;border:1px solid var(--line)}
+.fig span.on{background:var(--fg)}
+.symbols{font-size:1.8rem;margin:4px 0;letter-spacing:4px}
+.code{font-weight:800;margin:6px auto;border:2px dashed var(--line);border-radius:10px;max-width:200px;padding:4px}
+.eq{font-size:1.5rem;font-weight:800}
+.pad{display:grid;grid-template-columns:repeat(5,52px);gap:8px;justify-content:center;margin-bottom:10px}
+.pad button{height:48px;font-weight:700}
+.bar{height:6px;background:var(--line);border-radius:3px;margin-top:14px;overflow:hidden}
+.bar i{display:block;height:100%;background:var(--accent);animation:drain linear forwards}
+@keyframes drain{from{width:100%}to{width:0}}
+.score{font-size:2.6rem;font-weight:800;margin:0}
+.shots{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:8px;margin:18px 0}
+.shots img{width:220px;height:auto;flex:none;border-radius:16px;scroll-snap-align:start}
+.chips{display:flex;flex-wrap:wrap;gap:8px;padding:0;list-style:none}
+.chips a{display:inline-block;border:1px solid var(--line);background:var(--card);border-radius:999px;padding:6px 14px;text-decoration:none;font-size:.95rem}
+
+.rail{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:8px;margin:18px 0 6px}
+.rail .card{flex:0 0 72%;max-width:250px;scroll-snap-align:start}
+.arrows{display:flex;justify-content:space-between;align-items:center;color:var(--muted);font-size:.9rem}
+.arrows button{font:inherit;width:44px;height:36px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--fg);cursor:pointer}
+.mark{display:inline-flex;align-items:center;justify-content:center;flex:none;width:22px;height:22px;border-radius:50%;font-weight:800;font-size:.85rem;line-height:1;color:#fff}
+.mark.yes{background:#1f8a4c}.mark.part{background:#b86e00}.mark.no{background:#c2372f}
+.m{display:flex;gap:6px;align-items:flex-start}
+.legend{color:var(--muted);font-size:.9rem}.legend .mark{margin:0 2px 0 10px;vertical-align:middle}.legend .mark:first-child{margin-left:0}
+.result{margin:0;color:var(--muted)}
+.rail{scroll-behavior:smooth}
+
+h2[id],#demo{scroll-margin-top:12px}
+.actions{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:6px}
+.cta.alt{background:none;color:var(--accent);box-shadow:inset 0 0 0 2px var(--accent)}
+.box{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:4px 18px 8px;margin:32px 0}
+.box h2{margin-top:.8em}
+.steps{padding-left:22px}.steps li{margin-bottom:8px}
+.plans{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}
+@media (max-width:560px){
+table,tbody,tr,td{display:block}
+tr:first-child{display:none}
+tr{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 14px;margin-bottom:10px}
+td{border:0;padding:2px 0}
+td:first-child{font-weight:700}
+td:nth-child(2):not(:last-child){color:var(--muted)}
+td:last-child{margin-top:6px}
+}
