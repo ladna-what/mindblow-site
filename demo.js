@@ -61,7 +61,11 @@
     notes.forEach(n => el('p', 'result', n));
     el('p', '', score === total ? 'Clean run. The app goes further: longer sequences and tighter limits.'
       : 'Harder than it looks? Better to find out here than on the day. Time to practise.');
-    const a = el('a', 'cta', 'Download on the App Store');
+    const a = el('a', 'badge');
+    const img = el('img');
+    img.src = 'https://toolbox.marketingtools.apple.com/api/badges/download-on-the-app-store/black/en-us';
+    img.alt = 'Download on the App Store'; img.width = 160; img.height = 54;
+    a.append(img);
     a.href = 'https://apps.apple.com/app/id6838481060';
     el('p', 'updated', 'Pick a challenge above to try again. This is a mindblow demo, not a score on any real test.');
   }
