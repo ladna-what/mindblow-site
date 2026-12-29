@@ -61,8 +61,8 @@
     notes.forEach(n => el('p', 'result', n));
     el('p', '', score === total ? 'Clean run. The app goes further: longer sequences and tighter limits.'
       : 'Harder than it looks? Better to find out here than on the day. Time to practise.');
-    const a = el('a', 'cta', 'Get the app when it’s out');
-    a.href = 'mailto:ladna.apps@gmail.com?subject=Tell%20me%20when%20mindblow%20is%20out';
+    const a = el('a', 'cta', 'Download on the App Store');
+    a.href = 'https://apps.apple.com/app/id6838481060';
     el('p', 'updated', 'Pick a challenge above to try again. This is a mindblow demo, not a score on any real test.');
   }
 
